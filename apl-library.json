@@ -1,20 +1,20 @@
 {
-  "name": "ipydagred3",
-  "package": "ipydagred3",
-  "version": "1.0.0",
-  "title": "مكتبة ipydagred3 — مكتبة ipydagred3 للغة APL للغة APL",
-  "description": "مكتبة ipydagred3 للغة APL. كلمات عربية للغة APL تلف حزمة ipydagred3.",
-  "entry": "ipydagred3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ipydagred3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ipydagred3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ipydagred3"
+ "name": "ipydagred3",
+ "package": "ipydagred3",
+ "version": "1.0.0",
+ "title": "مكتبة ipydagred3 للغة APL",
+ "description": "مكتبة ipydagred3 للغة APL. كلمات عربية للغة APL تلف حزمة ipydagred3.",
+ "entry": "ipydagred3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ipydagred3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ipydagred3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ipydagred3"
 }
