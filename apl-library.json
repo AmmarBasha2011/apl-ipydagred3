@@ -3,7 +3,7 @@
  "package": "ipydagred3",
  "version": "1.0.0",
  "title": "مكتبة ipydagred3 للغة APL",
- "description": "مكتبة ipydagred3 للغة APL. كلمات عربية للغة APL تلف حزمة ipydagred3.",
+ "description": "رسم الرسوم الموجّهة داخل Jupyter بأسماء عربية: إضافة العُقد والرسوم.",
  "entry": "ipydagred3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
